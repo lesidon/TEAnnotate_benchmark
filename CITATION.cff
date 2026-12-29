@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use the TEAnnotate benchmark in your research, please cite the bioRxiv preprint."
+title: TEAnnotate benchmark
+type: software
+authors:
+  - name: The TEAnnotate contributors
+repository-code: "https://github.com/lesidon/TEAnnotate_benchmark"
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Sidorov
+      given-names: Leonid A.
+    - family-names: Khrameeva
+      given-names: Ekaterina E.
+  title: "TEAnnotate: a standardized workflow for automated discovery, curation, and classification of eukaryotic transposable elements"
+  journal: bioRxiv
+  year: 2026
+  doi: "10.64898/2026.12.22.772838"
+  url: "https://www.biorxiv.org/content/10.64898/2026.12.22.772838v1"

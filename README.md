@@ -2,6 +2,8 @@
 
 This source tree accompanies the TEAnnotate manuscript. It covers the 15-genome library benchmark, the maize large-library run, the HELIANO and ensemble comparisons, the classifier-only test sets, and the manuscript figures. The [TEAnnotate repository](https://github.com/lesidon/TEAnnotate) contains the current workflow for new analyses.
 
+[Cite the TEAnnotate benchmark](#citation)
+
 ## Layout
 
 | Directory | Contents |
@@ -35,3 +37,23 @@ To rebuild the summary tables from the archive, pass its extracted `benchmark/` 
 Use Linux, Nextflow and a compatible Java runtime. The workflow snapshots define the tool versions and environments. The discovery, masking and classifier scripts preserve the original Zhores paths and Slurm settings for provenance. Review the data roots, container and Conda paths, job accounts and resource settings before submitting jobs on another cluster. Start with `benchmark/heldout/run_heldout_v10.sh`, `benchmark/heldout/run_heldout_v13_maize.sh` and the maize controller and scoring scripts. Per-order base and family scoring are under `benchmark/edta_manual_bench/`. The classifier pool, split and evaluation scripts are under `benchmark/ensemble_v2/scripts/` and `benchmark/ensemble_v3_dfam37/`.
 
 The eventual release should link the versioned benchmark code to the deposited reviewer data. See the archived versions' license files for supplied third-party notices.
+
+## Citation
+
+If you use the TEAnnotate benchmark in your research, please cite our preprint.
+
+**Please also cite the original publications for the tools you used in your analysis.** The workflow snapshots in `code/` and the scripts in `benchmark/` document which tools each analysis uses.
+
+> Sidorov, L. A. and Khrameeva, E. E. (2026). [TEAnnotate: a standardized workflow for automated discovery, curation, and classification of eukaryotic transposable elements](https://www.biorxiv.org/content/10.64898/2026.12.22.772838v1). *bioRxiv*, version 1. [https://doi.org/10.64898/2026.12.22.772838](https://doi.org/10.64898/2026.12.22.772838)
+
+~~~bibtex
+@article{sidorov2026teannotate,
+  author  = {Sidorov, Leonid A. and Khrameeva, Ekaterina E.},
+  title   = {{TEAnnotate}: a standardized workflow for automated discovery, curation, and classification of eukaryotic transposable elements},
+  journal = {bioRxiv},
+  year    = {2026},
+  doi     = {10.64898/2026.12.22.772838},
+  url     = {https://www.biorxiv.org/content/10.64898/2026.12.22.772838v1},
+  note    = {Preprint, version 1}
+}
+~~~
